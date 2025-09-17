@@ -1,0 +1,12 @@
+[package]
+name = "fm_synth"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+hound = "3.5"
+rand = { version = "0.8", optional = true }
+clap = { version = "4.4", features = ["derive"], optional = true }
+
+[features]
+cli = ["rand", "clap"]
